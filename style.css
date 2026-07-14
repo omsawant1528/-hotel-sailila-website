@@ -1162,114 +1162,134 @@ grid-template-columns:1fr;
    MOBILE RESPONSIVE
 ========================= */
 
-@media (max-width:768px){
+@media (max-width: 768px) {
 
-/* Navbar */
+    /* Navbar */
+    .navbar{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 15px;
+    }
 
-.navbar{
-    flex-direction:column;
-    padding:15px;
-}
+    .nav-menu{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin: 20px 0;
+    }
 
-.nav-menu{
-    flex-direction:column;
-    gap:15px;
-    margin:20px 0;
-    text-align:center;
-}
+    .btn{
+        width: 100%;
+        text-align: center;
+    }
 
-.btn{
-    width:100%;
-    text-align:center;
-}
+    /* Hero */
+    .hero{
+        height: auto;
+        padding: 120px 20px 80px;
+    }
 
-/* Hero */
+    .hero h1,
+    .hero-content h1{
+        font-size: 42px;
+    }
 
-.hero{
-    height:auto;
-    padding:120px 20px 80px;
-}
+    .hero h3,
+    .hero-content h3{
+        font-size: 20px;
+    }
 
-.hero-content h1{
-    font-size:42px;
-}
+    .hero p,
+    .hero-content p{
+        font-size: 16px;
+    }
 
-.hero-content h3{
-    font-size:18px;
-}
+    .hero-btn{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
 
-.hero-content p{
-    font-size:16px;
-}
+    /* About */
+    .about{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
 
-.hero-btn{
-    display:flex;
-    flex-direction:column;
-    gap:15px;
-}
+    .about-image img{
+        width: 100%;
+        height: auto;
+    }
 
-/* About */
+    .about-box{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 20px;
+    }
 
-.about{
-    grid-template-columns:1fr;
-    gap:30px;
-    text-align:center;
-}
+    /* Menu */
+    .menu-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 
-.about-image img{
-    width:100%;
-}
+    /* Why Choose Us */
+    .why-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 
-.about-box{
-    grid-template-columns:repeat(2,1fr);
-}
+    /* Gallery */
+    .gallery-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 
-/* Menu */
+    /* Reviews */
+    .review-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 
-.menu-container{
-    grid-template-columns:1fr;
-}
+    /* Contact */
+    .contact-box{
+        width: 95%;
+        padding: 30px;
+    }
 
-/* Why */
+    /* Footer */
+    .footer-social{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
 
-.why-container{
-    grid-template-columns:1fr;
-}
+    /* Images */
+    img{
+        max-width: 100%;
+        height: auto;
+    }
 
-/* Gallery */
+    /* Headings */
+    h1{
+        font-size: 38px;
+    }
 
-.gallery-container{
-    grid-template-columns:1fr;
-}
+    h2{
+        font-size: 30px;
+    }
 
-/* Reviews */
-
-.review-container{
-    grid-template-columns:1fr;
-}
-
-/* Contact */
-
-.contact-box{
-    width:95%;
-}
-
-/* Footer */
-
-.footer-social{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-}
-
-/* Heading */
-
-h1{
-    font-size:38px;
-}
-
-h2{
-    font-size:30px;
-}
-
+    /* Prevent horizontal scroll */
+    body{
+        overflow-x: hidden;
+    }
 }
